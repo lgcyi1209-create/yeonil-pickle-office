@@ -247,8 +247,8 @@ html[data-theme="dark"] .iso-night{display:inline}
 
 /* price bars */
 .bars{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;align-items:end;margin-top:6px;height:132px}
-.bcol{display:grid;grid-template-rows:auto 1fr auto;height:100%;gap:6px;text-align:center}
-.bcol .b{height:100%;align-self:end;min-height:3px}
+.bcol{display:flex;flex-direction:column;justify-content:flex-end;height:100%;gap:6px;text-align:center}
+.bcol .b{min-height:3px}
 .bcol .v{font-size:12px;font-weight:800;letter-spacing:-0.02em}
 .bcol .b{width:100%;border-radius:8px 8px 4px 4px;background:linear-gradient(180deg,var(--grape-2),var(--grape));
   min-height:8px}
@@ -534,10 +534,10 @@ footer{margin-top:22px;padding:16px 4px 6px;border-top:1px solid var(--line);fon
       <div class="card">
         <div class="hd"><span class="em">🍇</span><h3>가락시장 샤인머스캣 2kg</h3><span class="src">12/01 (화) 확정 · 특 11,576원</span></div>
         <div class="bars" role="img" aria-label="등급별 2kg 시세: 특 1만1576원, 상 8257원, 중 5864원, 하 4236원">
-          <div class="bcol top"><div class="v tnum">11,576</div><div class="b" style="height:100%"></div><div class="k">특</div></div>
-          <div class="bcol g2"><div class="v tnum">8,257</div><div class="b" style="height:71%"></div><div class="k">상</div></div>
-          <div class="bcol g3"><div class="v tnum">5,864</div><div class="b" style="height:51%"></div><div class="k">중</div></div>
-          <div class="bcol g4"><div class="v tnum">4,236</div><div class="b" style="height:37%"></div><div class="k">하</div></div>
+          <div class="bcol top"><div class="v tnum">11,576</div><div class="b" style="height:83px"></div><div class="k">특</div></div>
+          <div class="bcol g2"><div class="v tnum">8,257</div><div class="b" style="height:59px"></div><div class="k">상</div></div>
+          <div class="bcol g3"><div class="v tnum">5,864</div><div class="b" style="height:42px"></div><div class="k">중</div></div>
+          <div class="bcol g4"><div class="v tnum">4,236</div><div class="b" style="height:31px"></div><div class="k">하</div></div>
         </div>
         <p class="note">특은 <b>+4.2%</b> 반등, 중·하는 -7~8%로 빠져 하품이 특품의 <b>36.6%</b>까지 벌어졌어요. 4kg은 특 23,045원(+1.3%)·상 19,584원(+0.5%). 전국 출하량 136톤(-16.6%), kg당 평균 3,713원(+1.2%)입니다.</p>
       </div>
